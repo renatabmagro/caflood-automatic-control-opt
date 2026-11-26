@@ -1,0 +1,16 @@
+scenario:
+  event: EAT8a
+  dem: test8DEMFinal
+  input_dir: .
+  input_file: eat8a.csv
+  output_dir: ../output-eat8a-optimization
+  result_file: ../output-eat8a-optimization/result.json
+
+optimization:
+  parameter:
+    name: Roughness Global
+    mode: continuous
+    values: [0.040, 0.055]
+  population_size: 4
+  generations: 1
+  seed: 42

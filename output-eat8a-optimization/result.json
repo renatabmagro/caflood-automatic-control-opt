@@ -1,0 +1,113 @@
+{
+  "selected": {
+    "roughness": 0.048557,
+    "global_moran": 0.9828442046373757,
+    "lisa_stdev": 4.10624634322008,
+    "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0001_0.048557",
+    "selection_rule": "maximum sum of normalized Moran and inverse LISA stdev",
+    "normalized_score": 1.0
+  },
+  "pareto_front": [
+    {
+      "roughness": 0.048557,
+      "global_moran": 0.9828442046373757,
+      "lisa_stdev": 4.10624634322008,
+      "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0001_0.048557"
+    },
+    {
+      "roughness": 0.040659,
+      "global_moran": 0.9828572877266952,
+      "lisa_stdev": 4.162685629601128,
+      "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0002_0.040659"
+    },
+    {
+      "roughness": 0.043316,
+      "global_moran": 0.9828490900985725,
+      "lisa_stdev": 4.144373463249979,
+      "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0000_0.043316"
+    },
+    {
+      "roughness": 0.041674,
+      "global_moran": 0.9828528617840072,
+      "lisa_stdev": 4.1547121117388865,
+      "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0003_0.041674"
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "individuals": [
+        {
+          "roughness": 0.049591,
+          "global_moran": 0.9828267538609673,
+          "lisa_stdev": 4.0993744449139875,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0000/individual_0000_0.049591"
+        },
+        {
+          "roughness": 0.040375,
+          "global_moran": 0.9828714507622692,
+          "lisa_stdev": 4.162925730864575,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0000/individual_0001_0.040375"
+        },
+        {
+          "roughness": 0.044125,
+          "global_moran": 0.9828493696156857,
+          "lisa_stdev": 4.1402142591843445,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0000/individual_0002_0.044125"
+        },
+        {
+          "roughness": 0.043348,
+          "global_moran": 0.9828487992475055,
+          "lisa_stdev": 4.142616130490591,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0000/individual_0003_0.043348"
+        }
+      ]
+    },
+    {
+      "generation": 1,
+      "individuals": [
+        {
+          "roughness": 0.048557,
+          "global_moran": 0.9828442046373757,
+          "lisa_stdev": 4.10624634322008,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0001_0.048557"
+        },
+        {
+          "roughness": 0.040659,
+          "global_moran": 0.9828572877266952,
+          "lisa_stdev": 4.162685629601128,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0002_0.040659"
+        },
+        {
+          "roughness": 0.043316,
+          "global_moran": 0.9828490900985725,
+          "lisa_stdev": 4.144373463249979,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0000_0.043316"
+        },
+        {
+          "roughness": 0.041674,
+          "global_moran": 0.9828528617840072,
+          "lisa_stdev": 4.1547121117388865,
+          "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0003_0.041674"
+        }
+      ]
+    }
+  ],
+  "seed": 42,
+  "configuration": {
+    "parameter": {
+      "name": "Roughness Global",
+      "mode": "continuous",
+      "values": [
+        0.04,
+        0.055
+      ]
+    },
+    "population_size": 4,
+    "generations": 1,
+    "event": "EAT8a",
+    "dem": "test8DEMFinal",
+    "input_dir": "/app/EAT8a",
+    "input_file": "/app/EAT8a/eat8a.csv"
+  }
+}

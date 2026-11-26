@@ -1,0 +1,6 @@
+data/*
+*.o
+teste
+dados.csv
+output/*
+time.txt

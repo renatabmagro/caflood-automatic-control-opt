@@ -1,0 +1,6 @@
+*.o
+autocaflood
+.DS_Store
+.git
+output/
+time.txt

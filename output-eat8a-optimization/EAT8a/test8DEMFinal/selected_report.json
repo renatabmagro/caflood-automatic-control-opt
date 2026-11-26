@@ -1,0 +1,32 @@
+{
+  "event": "EAT8a",
+  "dem": "test8DEMFinal",
+  "selected_solution": {
+    "roughness": 0.048557,
+    "global_moran": 0.9828442046373757,
+    "lisa_stdev": 4.10624634322008,
+    "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0001_0.048557",
+    "selection_rule": "maximum sum of normalized Moran and inverse LISA stdev",
+    "normalized_score": 1.0
+  },
+  "raster": "/app/output-eat8a-optimization/generation_0001/individual_0001_0.048557/output/individual_0001_0.048557_WDraster_PEAK.asc",
+  "raster_profile": {
+    "width": 483,
+    "height": 201,
+    "crs": null,
+    "transform": [
+      2.0,
+      0.0,
+      263976.0,
+      0.0,
+      -2.0,
+      664810.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0
+  },
+  "selected_output": "/app/output-eat8a-optimization/EAT8a/test8DEMFinal/selected_output",
+  "selected_input": "/app/output-eat8a-optimization/EAT8a/test8DEMFinal/selected_input"
+}

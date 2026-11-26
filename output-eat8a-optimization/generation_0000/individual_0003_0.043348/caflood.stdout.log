@@ -1,0 +1,1071 @@
+Pre-processing : individual_0003_0.043348
+------------------------------------------
+Saved Grid information
+Saved Elevation data
+-----------------
+Total run time taken (s) = 0.053763
+-----------------
+Simulation : individual_0003_0.043348
+Model      : 2
+Date Start : 2026-11-6 17:27:33
+------------------------------------------
+Loaded Grid data
+-----------------
+CA API Version     : 120
+       Impl Name   : OpenMP 1L VN Square Grid
+       Impl Version: 120
+Grid               : 
+       xNum        : 485
+       yNum        : 203
+       length      : 2
+       xCoo        : 263974
+       yCoo        : 664406
+-----------------
+Loaded Elevation data
+Highest elevation = 37.3813
+--------------------------------------------------------
+Infiltration computation     : no
+--------------------------------------------------------
+The events will end at 3300 (s) simulation time
+------------------------------------------
+-----------------
+Initialisation time taken (s) = 0.036792
+-----------------
+Start main loop
+-----------------
+Update Time Plot  (MIN 1):  WL VEL
+Update Time Plot  (MIN 2):  WL VEL
+Update Time Plot  (MIN 3):  WL VEL
+Update Time Plot  (MIN 4):  WL VEL
+Update Time Plot  (MIN 5):  WL VEL
+-----
+Progress (%): 1.67
+Total iterations = 674 Simulation time (MIN) = 5 Last DT = 0.13245
+Last iterations  = 674 Average DT =0.445104 Min DT = 0.176471 Max DT = 60
+UPSTRELV = 37.3813
+VAMAX    = 0.962647
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 0 INFILT = -0 WD = 7766.64
+-----------------
+Partial run time taken (s) = 2.62167
+-----------------
+Update Time Plot  (MIN 6):  WL VEL
+Update Time Plot  (MIN 7):  WL VEL
+Update Time Plot  (MIN 8):  WL VEL
+Update Time Plot  (MIN 9):  WL VEL
+Update Time Plot  (MIN 10):  WL VEL
+-----
+Progress (%): 3.33
+Total iterations = 3581 Simulation time (MIN) = 10 Last DT = 0.0950872
+Last iterations  = 2907 Average DT =0.103199 Min DT = 0.0892857 Max DT = 0.13245
+UPSTRELV = 37.3813
+VAMAX    = 0.917003
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 0 INFILT = -0 WD = 7766.64
+-----------------
+Partial run time taken (s) = 12.9709
+-----------------
+Update Time Plot  (MIN 11):  WL VEL
+Update Time Plot  (MIN 12):  WL VEL
+Update Time Plot  (MIN 13):  WL VEL
+Update Time Plot  (MIN 14):  WL VEL
+Update Time Plot  (MIN 15):  WL VEL
+-----
+Progress (%): 5.00
+Total iterations = 6373 Simulation time (MIN) = 15 Last DT = 0.131868
+Last iterations  = 2792 Average DT =0.10745 Min DT = 0.0950872 Max DT = 0.128205
+UPSTRELV = 37.3813
+VAMAX    = 0.992739
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 0 INFILT = -0 WD = 7766.64
+-----------------
+Partial run time taken (s) = 23.291
+-----------------
+Update Time Plot  (MIN 16):  WL VEL
+Update Time Plot  (MIN 17):  WL VEL
+Update Time Plot  (MIN 18):  WL VEL
+Update Time Plot  (MIN 19):  WL VEL
+Update Time Plot  (MIN 20):  WL VEL
+-----
+Progress (%): 6.67
+Total iterations = 8349 Simulation time (MIN) = 20 Last DT = 0.165289
+Last iterations  = 1976 Average DT =0.151822 Min DT = 0.131868 Max DT = 0.167598
+UPSTRELV = 37.3813
+VAMAX    = 0.933041
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 0 INFILT = -0 WD = 7766.64
+-----------------
+Partial run time taken (s) = 29.9403
+-----------------
+Update Time Plot  (MIN 21):  WL VEL
+Update Time Plot  (MIN 22):  WL VEL
+Update Time Plot  (MIN 23):  WL VEL
+Update Time Plot  (MIN 24):  WL VEL
+Update Time Plot  (MIN 25):  WL VEL
+-----
+Progress (%): 8.33
+Total iterations = 9956 Simulation time (MIN) = 25 Last DT = 0.0290416
+Last iterations  = 1607 Average DT =0.186683 Min DT = 0.165289 Max DT = 0.213523
+UPSTRELV = 37.3813
+VAMAX    = 0.850244
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 24.375 INFILT = -0 WD = 7791.01
+-----------------
+Partial run time taken (s) = 36.2817
+-----------------
+Update Time Plot  (MIN 26):  WL VEL
+Update Time Plot  (MIN 27):  WL VEL
+Update Time Plot  (MIN 28):  WL VEL
+Update Time Plot  (MIN 29):  WL VEL
+Update Time Plot  (MIN 30):  WL VEL
+-----
+Progress (%): 10.00
+Total iterations = 20258 Simulation time (MIN) = 30 Last DT = 0.0671141
+Last iterations  = 10302 Average DT =0.0291206 Min DT = 0.0146987 Max DT = 0.174927
+UPSTRELV = 37.3813
+VAMAX    = 1.65355
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 288.75 INFILT = -0 WD = 8055.39
+-----------------
+Partial run time taken (s) = 72.3586
+-----------------
+Update Time Plot  (MIN 31):  WL VEL
+Update Time Plot  (MIN 32):  WL VEL
+Update Time Plot  (MIN 33):  WL VEL
+Update Time Plot  (MIN 34):  WL VEL
+Update Time Plot  (MIN 35):  WL VEL
+-----
+Progress (%): 11.67
+Total iterations = 34948 Simulation time (MIN) = 35 Last DT = 0.0106026
+Last iterations  = 14690 Average DT =0.0204221 Min DT = 0.0111836 Max DT = 0.0671141
+UPSTRELV = 37.3813
+VAMAX    = 2.25018
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 1269.38 INFILT = -0 WD = 9036.02
+-----------------
+Partial run time taken (s) = 120.168
+-----------------
+Update Time Plot  (MIN 36):  WL VEL
+Update Time Plot  (MIN 37):  WL VEL
+Update Time Plot  (MIN 38):  WL VEL
+Update Time Plot  (MIN 39):  WL VEL
+Update Time Plot  (MIN 40):  WL VEL
+-----
+Progress (%): 13.33
+Total iterations = 56926 Simulation time (MIN) = 40 Last DT = 0.0264317
+Last iterations  = 21978 Average DT =0.01365 Min DT = 0.01 Max DT = 0.0269906
+UPSTRELV = 37.3813
+VAMAX    = 2.33579
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 2741.25 INFILT = -0 WD = 10507.9
+-----------------
+Partial run time taken (s) = 189.476
+-----------------
+Update Time Plot  (MIN 41):  WL VEL
+Update Time Plot  (MIN 42):  WL VEL
+Update Time Plot  (MIN 43):  WL VEL
+Update Time Plot  (MIN 44):  WL VEL
+Update Time Plot  (MIN 45):  WL VEL
+-----
+Progress (%): 15.00
+Total iterations = 74870 Simulation time (MIN) = 45 Last DT = 0.0113766
+Last iterations  = 17944 Average DT =0.0167187 Min DT = 0.01 Max DT = 0.0305966
+UPSTRELV = 37.3813
+VAMAX    = 1.93432
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 3875.62 INFILT = -0 WD = 11642.3
+-----------------
+Partial run time taken (s) = 242.946
+-----------------
+Update Time Plot  (MIN 46):  WL VEL
+Update Time Plot  (MIN 47):  WL VEL
+Update Time Plot  (MIN 48):  WL VEL
+Update Time Plot  (MIN 49):  WL VEL
+Update Time Plot  (MIN 50):  WL VEL
+-----
+Progress (%): 16.67
+Total iterations = 87196 Simulation time (MIN) = 50 Last DT = 0.0561798
+Last iterations  = 12326 Average DT =0.0243388 Min DT = 0.0113766 Max DT = 0.0508475
+UPSTRELV = 37.3813
+VAMAX    = 1.42978
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4248.75 INFILT = -0 WD = 12015.4
+-----------------
+Partial run time taken (s) = 280.726
+-----------------
+Update Time Plot  (MIN 51):  WL VEL
+Update Time Plot  (MIN 52):  WL VEL
+Update Time Plot  (MIN 53):  WL VEL
+Update Time Plot  (MIN 54):  WL VEL
+Update Time Plot  (MIN 55):  WL VEL
+-----
+Progress (%): 18.33
+Total iterations = 91762 Simulation time (MIN) = 55 Last DT = 0.0726392
+Last iterations  = 4566 Average DT =0.065703 Min DT = 0.0561798 Max DT = 0.0837989
+UPSTRELV = 37.3813
+VAMAX    = 1.27406
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 295.62
+-----------------
+Update Time Plot  (MIN 56):  WL VEL
+Update Time Plot  (MIN 57):  WL VEL
+Update Time Plot  (MIN 58):  WL VEL
+Update Time Plot  (MIN 59):  WL VEL
+Update Time Plot  (MIN 60):  WL VEL
+-----
+Progress (%): 20.00
+Total iterations = 95189 Simulation time (MIN) = 60 Last DT = 0.0938967
+Last iterations  = 3427 Average DT =0.0875401 Min DT = 0.0726392 Max DT = 0.116959
+UPSTRELV = 36.8813
+VAMAX    = 1.14009
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 306.825
+-----------------
+Update Time Plot  (MIN 61):  WL VEL
+Update Time Plot  (MIN 62):  WL VEL
+Update Time Plot  (MIN 63):  WL VEL
+Update Time Plot  (MIN 64):  WL VEL
+Update Time Plot  (MIN 65):  WL VEL
+-----
+Progress (%): 21.67
+Total iterations = 97952 Simulation time (MIN) = 65 Last DT = 0.123457
+Last iterations  = 2763 Average DT =0.108578 Min DT = 0.0938967 Max DT = 0.136364
+UPSTRELV = 36.8813
+VAMAX    = 0.920114
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 314.805
+-----------------
+Update Time Plot  (MIN 66):  WL VEL
+Update Time Plot  (MIN 67):  WL VEL
+Update Time Plot  (MIN 68):  WL VEL
+Update Time Plot  (MIN 69):  WL VEL
+Update Time Plot  (MIN 70):  WL VEL
+-----
+Progress (%): 23.33
+Total iterations = 100047 Simulation time (MIN) = 70 Last DT = 0.16129
+Last iterations  = 2095 Average DT =0.143198 Min DT = 0.123457 Max DT = 0.169014
+UPSTRELV = 36.8813
+VAMAX    = 0.765712
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 320.823
+-----------------
+Update Time Plot  (MIN 71):  WL VEL
+Update Time Plot  (MIN 72):  WL VEL
+Update Time Plot  (MIN 73):  WL VEL
+Update Time Plot  (MIN 74):  WL VEL
+Update Time Plot  (MIN 75):  WL VEL
+-----
+Progress (%): 25.00
+Total iterations = 101258 Simulation time (MIN) = 75 Last DT = 0.306122
+Last iterations  = 1211 Average DT =0.247729 Min DT = 0.16129 Max DT = 0.309278
+UPSTRELV = 36.8813
+VAMAX    = 0.615889
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 324.324
+-----------------
+Update Time Plot  (MIN 76):  WL VEL
+Update Time Plot  (MIN 77):  WL VEL
+Update Time Plot  (MIN 78):  WL VEL
+Update Time Plot  (MIN 79):  WL VEL
+Update Time Plot  (MIN 80):  WL VEL
+-----
+Progress (%): 26.67
+Total iterations = 102134 Simulation time (MIN) = 80 Last DT = 0.377358
+Last iterations  = 876 Average DT =0.342466 Min DT = 0.306122 Max DT = 0.368098
+UPSTRELV = 36.8813
+VAMAX    = 0.527233
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 326.861
+-----------------
+Update Time Plot  (MIN 81):  WL VEL
+Update Time Plot  (MIN 82):  WL VEL
+Update Time Plot  (MIN 83):  WL VEL
+Update Time Plot  (MIN 84):  WL VEL
+Update Time Plot  (MIN 85):  WL VEL
+-----
+Progress (%): 28.33
+Total iterations = 103298 Simulation time (MIN) = 85 Last DT = 0.402685
+Last iterations  = 1164 Average DT =0.257732 Min DT = 0.11194 Max DT = 0.387097
+UPSTRELV = 36.8813
+VAMAX    = 0.493656
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 330.138
+-----------------
+Update Time Plot  (MIN 86):  WL VEL
+Update Time Plot  (MIN 87):  WL VEL
+Update Time Plot  (MIN 88):  WL VEL
+Update Time Plot  (MIN 89):  WL VEL
+Update Time Plot  (MIN 90):  WL VEL
+-----
+Progress (%): 30.00
+Total iterations = 104025 Simulation time (MIN) = 90 Last DT = 0.431655
+Last iterations  = 727 Average DT =0.412655 Min DT = 0.402685 Max DT = 0.425532
+UPSTRELV = 36.8813
+VAMAX    = 0.463279
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 332.187
+-----------------
+Update Time Plot  (MIN 91):  WL VEL
+Update Time Plot  (MIN 92):  WL VEL
+Update Time Plot  (MIN 93):  WL VEL
+Update Time Plot  (MIN 94):  WL VEL
+Update Time Plot  (MIN 95):  WL VEL
+-----
+Progress (%): 31.67
+Total iterations = 104702 Simulation time (MIN) = 95 Last DT = 0.461538
+Last iterations  = 677 Average DT =0.443131 Min DT = 0.431655 Max DT = 0.454545
+UPSTRELV = 36.8813
+VAMAX    = 0.432698
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 334.108
+-----------------
+Update Time Plot  (MIN 96):  WL VEL
+Update Time Plot  (MIN 97):  WL VEL
+Update Time Plot  (MIN 98):  WL VEL
+Update Time Plot  (MIN 99):  WL VEL
+Update Time Plot  (MIN 100):  WL VEL
+-----
+Progress (%): 33.33
+Total iterations = 105340 Simulation time (MIN) = 100 Last DT = 0.487805
+Last iterations  = 638 Average DT =0.470219 Min DT = 0.461538 Max DT = 0.48
+UPSTRELV = 36.8813
+VAMAX    = 0.409726
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 335.996
+-----------------
+Update Time Plot  (MIN 101):  WL VEL
+Update Time Plot  (MIN 102):  WL VEL
+Update Time Plot  (MIN 103):  WL VEL
+Update Time Plot  (MIN 104):  WL VEL
+Update Time Plot  (MIN 105):  WL VEL
+-----
+Progress (%): 35.00
+Total iterations = 105943 Simulation time (MIN) = 105 Last DT = 0.512821
+Last iterations  = 603 Average DT =0.497512 Min DT = 0.487805 Max DT = 0.508475
+UPSTRELV = 36.8813
+VAMAX    = 0.386935
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 337.622
+-----------------
+Update Time Plot  (MIN 106):  WL VEL
+Update Time Plot  (MIN 107):  WL VEL
+Update Time Plot  (MIN 108):  WL VEL
+Update Time Plot  (MIN 109):  WL VEL
+Update Time Plot  (MIN 110):  WL VEL
+-----
+Progress (%): 36.67
+Total iterations = 106514 Simulation time (MIN) = 110 Last DT = 0.545455
+Last iterations  = 571 Average DT =0.525394 Min DT = 0.512821 Max DT = 0.535714
+UPSTRELV = 36.8813
+VAMAX    = 0.366564
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 339.122
+-----------------
+Update Time Plot  (MIN 111):  WL VEL
+Update Time Plot  (MIN 112):  WL VEL
+Update Time Plot  (MIN 113):  WL VEL
+Update Time Plot  (MIN 114):  WL VEL
+Update Time Plot  (MIN 115):  WL VEL
+-----
+Progress (%): 38.33
+Total iterations = 107054 Simulation time (MIN) = 115 Last DT = 0.571429
+Last iterations  = 540 Average DT =0.555556 Min DT = 0.545455 Max DT = 0.566038
+UPSTRELV = 36.8813
+VAMAX    = 0.347402
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 340.549
+-----------------
+Update Time Plot  (MIN 116):  WL VEL
+Update Time Plot  (MIN 117):  WL VEL
+Update Time Plot  (MIN 118):  WL VEL
+Update Time Plot  (MIN 119):  WL VEL
+Update Time Plot  (MIN 120):  WL VEL
+-----
+Progress (%): 40.00
+Total iterations = 107569 Simulation time (MIN) = 120 Last DT = 0.6
+Last iterations  = 515 Average DT =0.582524 Min DT = 0.571429 Max DT = 0.594059
+UPSTRELV = 36.8813
+VAMAX    = 0.330703
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 341.922
+-----------------
+Update Time Plot  (MIN 121):  WL VEL
+Update Time Plot  (MIN 122):  WL VEL
+Update Time Plot  (MIN 123):  WL VEL
+Update Time Plot  (MIN 124):  WL VEL
+Update Time Plot  (MIN 125):  WL VEL
+-----
+Progress (%): 41.67
+Total iterations = 108058 Simulation time (MIN) = 125 Last DT = 0.631579
+Last iterations  = 489 Average DT =0.613497 Min DT = 0.6 Max DT = 0.625
+UPSTRELV = 36.8813
+VAMAX    = 0.315477
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 343.211
+-----------------
+Update Time Plot  (MIN 126):  WL VEL
+Update Time Plot  (MIN 127):  WL VEL
+Update Time Plot  (MIN 128):  WL VEL
+Update Time Plot  (MIN 129):  WL VEL
+Update Time Plot  (MIN 130):  WL VEL
+-----
+Progress (%): 43.33
+Total iterations = 108525 Simulation time (MIN) = 130 Last DT = 0.659341
+Last iterations  = 467 Average DT =0.642398 Min DT = 0.631579 Max DT = 0.652174
+UPSTRELV = 36.8813
+VAMAX    = 0.301925
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 344.416
+-----------------
+Update Time Plot  (MIN 131):  WL VEL
+Update Time Plot  (MIN 132):  WL VEL
+Update Time Plot  (MIN 133):  WL VEL
+Update Time Plot  (MIN 134):  WL VEL
+Update Time Plot  (MIN 135):  WL VEL
+-----
+Progress (%): 45.00
+Total iterations = 108973 Simulation time (MIN) = 135 Last DT = 0.689655
+Last iterations  = 448 Average DT =0.669643 Min DT = 0.659341 Max DT = 0.681818
+UPSTRELV = 36.8813
+VAMAX    = 0.289287
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 345.575
+-----------------
+Update Time Plot  (MIN 136):  WL VEL
+Update Time Plot  (MIN 137):  WL VEL
+Update Time Plot  (MIN 138):  WL VEL
+Update Time Plot  (MIN 139):  WL VEL
+Update Time Plot  (MIN 140):  WL VEL
+-----
+Progress (%): 46.67
+Total iterations = 109403 Simulation time (MIN) = 140 Last DT = 0.714286
+Last iterations  = 430 Average DT =0.697674 Min DT = 0.689655 Max DT = 0.705882
+UPSTRELV = 36.8813
+VAMAX    = 0.277876
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 346.647
+-----------------
+Update Time Plot  (MIN 141):  WL VEL
+Update Time Plot  (MIN 142):  WL VEL
+Update Time Plot  (MIN 143):  WL VEL
+Update Time Plot  (MIN 144):  WL VEL
+Update Time Plot  (MIN 145):  WL VEL
+-----
+Progress (%): 48.33
+Total iterations = 109815 Simulation time (MIN) = 145 Last DT = 0.740741
+Last iterations  = 412 Average DT =0.728155 Min DT = 0.714286 Max DT = 0.740741
+UPSTRELV = 36.8813
+VAMAX    = 0.266679
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 347.669
+-----------------
+Update Time Plot  (MIN 146):  WL VEL
+Update Time Plot  (MIN 147):  WL VEL
+Update Time Plot  (MIN 148):  WL VEL
+Update Time Plot  (MIN 149):  WL VEL
+Update Time Plot  (MIN 150):  WL VEL
+-----
+Progress (%): 50.00
+Total iterations = 110212 Simulation time (MIN) = 150 Last DT = 0.779221
+Last iterations  = 397 Average DT =0.755668 Min DT = 0.740741 Max DT = 0.769231
+UPSTRELV = 36.8813
+VAMAX    = 0.256041
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 348.625
+-----------------
+Update Time Plot  (MIN 151):  WL VEL
+Update Time Plot  (MIN 152):  WL VEL
+Update Time Plot  (MIN 153):  WL VEL
+Update Time Plot  (MIN 154):  WL VEL
+Update Time Plot  (MIN 155):  WL VEL
+-----
+Progress (%): 51.67
+Total iterations = 110593 Simulation time (MIN) = 155 Last DT = 0.810811
+Last iterations  = 381 Average DT =0.787402 Min DT = 0.779221 Max DT = 0.8
+UPSTRELV = 36.8813
+VAMAX    = 0.246115
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 349.54
+-----------------
+Update Time Plot  (MIN 156):  WL VEL
+Update Time Plot  (MIN 157):  WL VEL
+Update Time Plot  (MIN 158):  WL VEL
+Update Time Plot  (MIN 159):  WL VEL
+Update Time Plot  (MIN 160):  WL VEL
+-----
+Progress (%): 53.33
+Total iterations = 110958 Simulation time (MIN) = 160 Last DT = 0.84507
+Last iterations  = 365 Average DT =0.821918 Min DT = 0.810811 Max DT = 0.833333
+UPSTRELV = 36.8813
+VAMAX    = 0.234957
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 350.429
+-----------------
+Update Time Plot  (MIN 161):  WL VEL
+Update Time Plot  (MIN 162):  WL VEL
+Update Time Plot  (MIN 163):  WL VEL
+Update Time Plot  (MIN 164):  WL VEL
+Update Time Plot  (MIN 165):  WL VEL
+-----
+Progress (%): 55.00
+Total iterations = 111307 Simulation time (MIN) = 165 Last DT = 0.882353
+Last iterations  = 349 Average DT =0.859599 Min DT = 0.84507 Max DT = 0.869565
+UPSTRELV = 36.8813
+VAMAX    = 0.224757
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 351.27
+-----------------
+Update Time Plot  (MIN 166):  WL VEL
+Update Time Plot  (MIN 167):  WL VEL
+Update Time Plot  (MIN 168):  WL VEL
+Update Time Plot  (MIN 169):  WL VEL
+Update Time Plot  (MIN 170):  WL VEL
+-----
+Progress (%): 56.67
+Total iterations = 111641 Simulation time (MIN) = 170 Last DT = 0.923077
+Last iterations  = 334 Average DT =0.898204 Min DT = 0.882353 Max DT = 0.909091
+UPSTRELV = 36.8813
+VAMAX    = 0.215578
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 352.062
+-----------------
+Update Time Plot  (MIN 171):  WL VEL
+Update Time Plot  (MIN 172):  WL VEL
+Update Time Plot  (MIN 173):  WL VEL
+Update Time Plot  (MIN 174):  WL VEL
+Update Time Plot  (MIN 175):  WL VEL
+-----
+Progress (%): 58.33
+Total iterations = 111962 Simulation time (MIN) = 175 Last DT = 0.967742
+Last iterations  = 321 Average DT =0.934579 Min DT = 0.923077 Max DT = 0.952381
+UPSTRELV = 36.8813
+VAMAX    = 0.206605
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 352.842
+-----------------
+Update Time Plot  (MIN 176):  WL VEL
+Update Time Plot  (MIN 177):  WL VEL
+Update Time Plot  (MIN 178):  WL VEL
+Update Time Plot  (MIN 179):  WL VEL
+Update Time Plot  (MIN 180):  WL VEL
+-----
+Progress (%): 60.00
+Total iterations = 112268 Simulation time (MIN) = 180 Last DT = 1
+Last iterations  = 306 Average DT =0.980392 Min DT = 0.967742 Max DT = 1
+UPSTRELV = 36.8813
+VAMAX    = 0.198084
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 353.557
+-----------------
+Update Time Plot  (MIN 181):  WL VEL
+Update Time Plot  (MIN 182):  WL VEL
+Update Time Plot  (MIN 183):  WL VEL
+Update Time Plot  (MIN 184):  WL VEL
+Update Time Plot  (MIN 185):  WL VEL
+-----
+Progress (%): 61.67
+Total iterations = 112563 Simulation time (MIN) = 185 Last DT = 1.03448
+Last iterations  = 295 Average DT =1.01695 Min DT = 1 Max DT = 1.03448
+UPSTRELV = 36.8813
+VAMAX    = 0.190661
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 354.244
+-----------------
+Update Time Plot  (MIN 186):  WL VEL
+Update Time Plot  (MIN 187):  WL VEL
+Update Time Plot  (MIN 188):  WL VEL
+Update Time Plot  (MIN 189):  WL VEL
+Update Time Plot  (MIN 190):  WL VEL
+-----
+Progress (%): 63.33
+Total iterations = 112847 Simulation time (MIN) = 190 Last DT = 1.07143
+Last iterations  = 284 Average DT =1.05634 Min DT = 1.03448 Max DT = 1.07143
+UPSTRELV = 36.8813
+VAMAX    = 0.183341
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 354.904
+-----------------
+Update Time Plot  (MIN 191):  WL VEL
+Update Time Plot  (MIN 192):  WL VEL
+Update Time Plot  (MIN 193):  WL VEL
+Update Time Plot  (MIN 194):  WL VEL
+Update Time Plot  (MIN 195):  WL VEL
+-----
+Progress (%): 65.00
+Total iterations = 113121 Simulation time (MIN) = 195 Last DT = 1.13208
+Last iterations  = 274 Average DT =1.09489 Min DT = 1.07143 Max DT = 1.11111
+UPSTRELV = 36.8813
+VAMAX    = 0.176469
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 355.527
+-----------------
+Update Time Plot  (MIN 196):  WL VEL
+Update Time Plot  (MIN 197):  WL VEL
+Update Time Plot  (MIN 198):  WL VEL
+Update Time Plot  (MIN 199):  WL VEL
+Update Time Plot  (MIN 200):  WL VEL
+-----
+Progress (%): 66.67
+Total iterations = 113384 Simulation time (MIN) = 200 Last DT = 1.15385
+Last iterations  = 263 Average DT =1.14068 Min DT = 1.13208 Max DT = 1.15385
+UPSTRELV = 36.8813
+VAMAX    = 0.170649
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 356.113
+-----------------
+Update Time Plot  (MIN 201):  WL VEL
+Update Time Plot  (MIN 202):  WL VEL
+Update Time Plot  (MIN 203):  WL VEL
+Update Time Plot  (MIN 204):  WL VEL
+Update Time Plot  (MIN 205):  WL VEL
+-----
+Progress (%): 68.33
+Total iterations = 113639 Simulation time (MIN) = 205 Last DT = 1.2
+Last iterations  = 255 Average DT =1.17647 Min DT = 1.15385 Max DT = 1.2
+UPSTRELV = 36.8813
+VAMAX    = 0.164901
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 356.692
+-----------------
+Update Time Plot  (MIN 206):  WL VEL
+Update Time Plot  (MIN 207):  WL VEL
+Update Time Plot  (MIN 208):  WL VEL
+Update Time Plot  (MIN 209):  WL VEL
+Update Time Plot  (MIN 210):  WL VEL
+-----
+Progress (%): 70.00
+Total iterations = 113886 Simulation time (MIN) = 210 Last DT = 1.25
+Last iterations  = 247 Average DT =1.21457 Min DT = 1.2 Max DT = 1.22449
+UPSTRELV = 36.8813
+VAMAX    = 0.15963
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 357.24
+-----------------
+Update Time Plot  (MIN 211):  WL VEL
+Update Time Plot  (MIN 212):  WL VEL
+Update Time Plot  (MIN 213):  WL VEL
+Update Time Plot  (MIN 214):  WL VEL
+Update Time Plot  (MIN 215):  WL VEL
+-----
+Progress (%): 71.67
+Total iterations = 114125 Simulation time (MIN) = 215 Last DT = 1.2766
+Last iterations  = 239 Average DT =1.25523 Min DT = 1.25 Max DT = 1.2766
+UPSTRELV = 36.8813
+VAMAX    = 0.154748
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 357.775
+-----------------
+Update Time Plot  (MIN 216):  WL VEL
+Update Time Plot  (MIN 217):  WL VEL
+Update Time Plot  (MIN 218):  WL VEL
+Update Time Plot  (MIN 219):  WL VEL
+Update Time Plot  (MIN 220):  WL VEL
+-----
+Progress (%): 73.33
+Total iterations = 114357 Simulation time (MIN) = 220 Last DT = 1.30435
+Last iterations  = 232 Average DT =1.2931 Min DT = 1.2766 Max DT = 1.30435
+UPSTRELV = 36.8813
+VAMAX    = 0.150007
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 358.274
+-----------------
+Update Time Plot  (MIN 221):  WL VEL
+Update Time Plot  (MIN 222):  WL VEL
+Update Time Plot  (MIN 223):  WL VEL
+Update Time Plot  (MIN 224):  WL VEL
+Update Time Plot  (MIN 225):  WL VEL
+-----
+Progress (%): 75.00
+Total iterations = 114582 Simulation time (MIN) = 225 Last DT = 1.36364
+Last iterations  = 225 Average DT =1.33333 Min DT = 1.30435 Max DT = 1.36364
+UPSTRELV = 36.8813
+VAMAX    = 0.145421
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 358.901
+-----------------
+Update Time Plot  (MIN 226):  WL VEL
+Update Time Plot  (MIN 227):  WL VEL
+Update Time Plot  (MIN 228):  WL VEL
+Update Time Plot  (MIN 229):  WL VEL
+Update Time Plot  (MIN 230):  WL VEL
+-----
+Progress (%): 76.67
+Total iterations = 114800 Simulation time (MIN) = 230 Last DT = 1.39535
+Last iterations  = 218 Average DT =1.37615 Min DT = 1.36364 Max DT = 1.39535
+UPSTRELV = 36.8813
+VAMAX    = 0.14133
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 359.399
+-----------------
+Update Time Plot  (MIN 231):  WL VEL
+Update Time Plot  (MIN 232):  WL VEL
+Update Time Plot  (MIN 233):  WL VEL
+Update Time Plot  (MIN 234):  WL VEL
+Update Time Plot  (MIN 235):  WL VEL
+-----
+Progress (%): 78.33
+Total iterations = 115012 Simulation time (MIN) = 235 Last DT = 1.42857
+Last iterations  = 212 Average DT =1.41509 Min DT = 1.39535 Max DT = 1.42857
+UPSTRELV = 36.8813
+VAMAX    = 0.137398
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 359.861
+-----------------
+Update Time Plot  (MIN 236):  WL VEL
+Update Time Plot  (MIN 237):  WL VEL
+Update Time Plot  (MIN 238):  WL VEL
+Update Time Plot  (MIN 239):  WL VEL
+Update Time Plot  (MIN 240):  WL VEL
+-----
+Progress (%): 80.00
+Total iterations = 115218 Simulation time (MIN) = 240 Last DT = 1.46341
+Last iterations  = 206 Average DT =1.45631 Min DT = 1.42857 Max DT = 1.46341
+UPSTRELV = 36.8813
+VAMAX    = 0.133763
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 360.325
+-----------------
+Update Time Plot  (MIN 241):  WL VEL
+Update Time Plot  (MIN 242):  WL VEL
+Update Time Plot  (MIN 243):  WL VEL
+Update Time Plot  (MIN 244):  WL VEL
+Update Time Plot  (MIN 245):  WL VEL
+-----
+Progress (%): 81.67
+Total iterations = 115419 Simulation time (MIN) = 245 Last DT = 1.5
+Last iterations  = 201 Average DT =1.49254 Min DT = 1.46341 Max DT = 1.5
+UPSTRELV = 36.8813
+VAMAX    = 0.130332
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 360.965
+-----------------
+Update Time Plot  (MIN 246):  WL VEL
+Update Time Plot  (MIN 247):  WL VEL
+Update Time Plot  (MIN 248):  WL VEL
+Update Time Plot  (MIN 249):  WL VEL
+Update Time Plot  (MIN 250):  WL VEL
+-----
+Progress (%): 83.33
+Total iterations = 115615 Simulation time (MIN) = 250 Last DT = 1.53846
+Last iterations  = 196 Average DT =1.53061 Min DT = 1.5 Max DT = 1.53846
+UPSTRELV = 36.8813
+VAMAX    = 0.127084
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 361.383
+-----------------
+Update Time Plot  (MIN 251):  WL VEL
+Update Time Plot  (MIN 252):  WL VEL
+Update Time Plot  (MIN 253):  WL VEL
+Update Time Plot  (MIN 254):  WL VEL
+Update Time Plot  (MIN 255):  WL VEL
+-----
+Progress (%): 85.00
+Total iterations = 115806 Simulation time (MIN) = 255 Last DT = 1.57895
+Last iterations  = 191 Average DT =1.57068 Min DT = 1.53846 Max DT = 1.57895
+UPSTRELV = 36.8813
+VAMAX    = 0.12451
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 361.804
+-----------------
+Update Time Plot  (MIN 256):  WL VEL
+Update Time Plot  (MIN 257):  WL VEL
+Update Time Plot  (MIN 258):  WL VEL
+Update Time Plot  (MIN 259):  WL VEL
+Update Time Plot  (MIN 260):  WL VEL
+-----
+Progress (%): 86.67
+Total iterations = 115994 Simulation time (MIN) = 260 Last DT = 1.62162
+Last iterations  = 188 Average DT =1.59574 Min DT = 1.57895 Max DT = 1.62162
+UPSTRELV = 36.3813
+VAMAX    = 0.121687
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 362.204
+-----------------
+Update Time Plot  (MIN 261):  WL VEL
+Update Time Plot  (MIN 262):  WL VEL
+Update Time Plot  (MIN 263):  WL VEL
+Update Time Plot  (MIN 264):  WL VEL
+Update Time Plot  (MIN 265):  WL VEL
+-----
+Progress (%): 88.33
+Total iterations = 116177 Simulation time (MIN) = 265 Last DT = 1.66667
+Last iterations  = 183 Average DT =1.63934 Min DT = 1.62162 Max DT = 1.66667
+UPSTRELV = 36.3813
+VAMAX    = 0.11873
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 362.594
+-----------------
+Update Time Plot  (MIN 266):  WL VEL
+Update Time Plot  (MIN 267):  WL VEL
+Update Time Plot  (MIN 268):  WL VEL
+Update Time Plot  (MIN 269):  WL VEL
+Update Time Plot  (MIN 270):  WL VEL
+-----
+Progress (%): 90.00
+Total iterations = 116357 Simulation time (MIN) = 270 Last DT = 1.71429
+Last iterations  = 180 Average DT =1.66667 Min DT = 1.66667 Max DT = 1.66667
+UPSTRELV = 36.3813
+VAMAX    = 0.116314
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 362.969
+-----------------
+Update Time Plot  (MIN 271):  WL VEL
+Update Time Plot  (MIN 272):  WL VEL
+Update Time Plot  (MIN 273):  WL VEL
+Update Time Plot  (MIN 274):  WL VEL
+Update Time Plot  (MIN 275):  WL VEL
+-----
+Progress (%): 91.67
+Total iterations = 116532 Simulation time (MIN) = 275 Last DT = 1.71429
+Last iterations  = 175 Average DT =1.71429 Min DT = 1.71429 Max DT = 1.71429
+UPSTRELV = 36.3813
+VAMAX    = 0.11401
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 363.331
+-----------------
+Update Time Plot  (MIN 276):  WL VEL
+Update Time Plot  (MIN 277):  WL VEL
+Update Time Plot  (MIN 278):  WL VEL
+Update Time Plot  (MIN 279):  WL VEL
+Update Time Plot  (MIN 280):  WL VEL
+-----
+Progress (%): 93.33
+Total iterations = 116704 Simulation time (MIN) = 280 Last DT = 1.76471
+Last iterations  = 172 Average DT =1.74419 Min DT = 1.71429 Max DT = 1.76471
+UPSTRELV = 36.3813
+VAMAX    = 0.111697
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 363.731
+-----------------
+Update Time Plot  (MIN 281):  WL VEL
+Update Time Plot  (MIN 282):  WL VEL
+Update Time Plot  (MIN 283):  WL VEL
+Update Time Plot  (MIN 284):  WL VEL
+Update Time Plot  (MIN 285):  WL VEL
+-----
+Progress (%): 95.00
+Total iterations = 116874 Simulation time (MIN) = 285 Last DT = 1.81818
+Last iterations  = 170 Average DT =1.76471 Min DT = 1.76471 Max DT = 1.76471
+UPSTRELV = 36.3813
+VAMAX    = 0.109694
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 364.09
+-----------------
+Update Time Plot  (MIN 286):  WL VEL
+Update Time Plot  (MIN 287):  WL VEL
+Update Time Plot  (MIN 288):  WL VEL
+Update Time Plot  (MIN 289):  WL VEL
+Update Time Plot  (MIN 290):  WL VEL
+-----
+Progress (%): 96.67
+Total iterations = 117039 Simulation time (MIN) = 290 Last DT = 1.81818
+Last iterations  = 165 Average DT =1.81818 Min DT = 1.81818 Max DT = 1.81818
+UPSTRELV = 36.3813
+VAMAX    = 0.107749
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 364.422
+-----------------
+Update Time Plot  (MIN 291):  WL VEL
+Update Time Plot  (MIN 292):  WL VEL
+Update Time Plot  (MIN 293):  WL VEL
+Update Time Plot  (MIN 294):  WL VEL
+Update Time Plot  (MIN 295):  WL VEL
+-----
+Progress (%): 98.33
+Total iterations = 117202 Simulation time (MIN) = 295 Last DT = 1.875
+Last iterations  = 163 Average DT =1.84049 Min DT = 1.81818 Max DT = 1.875
+UPSTRELV = 36.3813
+VAMAX    = 0.105691
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+Partial run time taken (s) = 364.75
+-----------------
+Update Time Plot  (MIN 296):  WL VEL
+Update Time Plot  (MIN 297):  WL VEL
+Update Time Plot  (MIN 298):  WL VEL
+Update Time Plot  (MIN 299):  WL VEL
+Update Time Plot  (MIN 300):  WL VEL
+Write Raster Grid (MIN 300):  WDPEAK VAPEAK
+-----
+Progress (%): 100.00
+Total iterations = 117362 Simulation time (MIN) = 300 Last DT = 1.875
+Last iterations  = 160 Average DT =1.875 Min DT = 1.875 Max DT = 1.875
+UPSTRELV = 36.3813
+VAMAX    = 0.103884
+-----
+Volume check:
+RAIN = 7766.64 INFLOW = 4291.88 INFILT = -0 WD = 12058.5
+-----------------
+-----------------
+Total run time taken (s) = 365.079
+-----------------
+Simulation : individual_0003_0.043348
+Model      : 2
+Date End   : 2026-11-6 17:33:38
+------------------------------------------
+Post-processing : individual_0003_0.043348
+------------------------------------------
+Loaded Grid data
+Loaded Elevation data
+Write Raster Grid: /app/output-eat8a-optimization/generation_0000/individual_0003_0.043348/output//individual_0003_0.043348_WDraster_PEAK
+Write Raster Grid: /app/output-eat8a-optimization/generation_0000/individual_0003_0.043348/output//individual_0003_0.043348_VELraster_V_PEAK
+Cleaned data
+-----------------
+Total run time taken (s) = 0.119014
+-----------------

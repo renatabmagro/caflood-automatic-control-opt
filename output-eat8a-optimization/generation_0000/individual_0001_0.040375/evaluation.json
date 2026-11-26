@@ -1,0 +1,8 @@
+{
+  "generation": 0,
+  "individual": 1,
+  "roughness": 0.040375,
+  "raster": "output/individual_0001_0.040375_WDraster_PEAK.asc",
+  "global_moran": 0.9828714507622692,
+  "lisa_stdev": 4.162925730864575
+}

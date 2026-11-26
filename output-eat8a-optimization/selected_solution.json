@@ -1,0 +1,8 @@
+{
+  "roughness": 0.048557,
+  "global_moran": 0.9828442046373757,
+  "lisa_stdev": 4.10624634322008,
+  "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0001_0.048557",
+  "selection_rule": "maximum sum of normalized Moran and inverse LISA stdev",
+  "normalized_score": 1.0
+}

@@ -1,0 +1,7 @@
+deap
+esda
+libpysal
+matplotlib
+numpy<2
+rasterio
+PyYAML

@@ -1,0 +1,26 @@
+[
+  {
+    "roughness": 0.048557,
+    "global_moran": 0.9828442046373757,
+    "lisa_stdev": 4.10624634322008,
+    "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0001_0.048557"
+  },
+  {
+    "roughness": 0.040659,
+    "global_moran": 0.9828572877266952,
+    "lisa_stdev": 4.162685629601128,
+    "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0002_0.040659"
+  },
+  {
+    "roughness": 0.043316,
+    "global_moran": 0.9828490900985725,
+    "lisa_stdev": 4.144373463249979,
+    "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0000_0.043316"
+  },
+  {
+    "roughness": 0.041674,
+    "global_moran": 0.9828528617840072,
+    "lisa_stdev": 4.1547121117388865,
+    "evaluation_dir": "/app/output-eat8a-optimization/generation_0001/individual_0003_0.041674"
+  }
+]
